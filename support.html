@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>AppNod support</title>
+<style>
+:root { --bg:#F1F2F5; --ink:#0F1218; --soft:#565C68; --line:#D5D8DE; }
+@media (prefers-color-scheme: dark) { :root { --bg:#0B0D12; --ink:#F2F4F8; --soft:#A0A7B4; --line:#2A2F39; } }
+body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.55 -apple-system, system-ui, sans-serif; }
+main { max-width:640px; margin:0 auto; padding:32px 20px 64px; }
+h1 { font-size:34px; line-height:1.15; margin:0 0 8px; }
+h1 + p, nav { color:var(--soft); }
+h2 { font-size:20px; margin:32px 0 8px; }
+p, ul { margin:0 0 12px; } ul { padding-left:22px; } li { margin:4px 0; }
+a { color:inherit; } nav { margin-bottom:24px; } nav a { display:inline-block; padding:10px 12px 10px 0; }
+section + section { border-top:1px solid var(--line); margin-top:48px; padding-top:40px; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="#nl" lang="nl">Nederlands</a> <a href="#en" lang="en">English</a></nav>
+<section id="nl" lang="nl">
+<h1>Hulp bij AppNod</h1>
+<p>Heb je een vraag of werkt er iets niet? Mail naar <a href="mailto:movieswipecontact@gmail.com">movieswipecontact@gmail.com</a>. Stuur nooit je sleutel of het .p8-bestand mee.</p>
+<h2>Hoe koppel ik mijn apps?</h2>
+<ul><li>Open in App Store Connect Users and Access en daarna Integrations. Maak daar een sleutel en download het .p8-bestand.</li><li>Bewaar het bestand in Bestanden op je iPhone. Kies het in AppNod bij Instellingen en vul de Key ID en Issuer ID in.</li><li>Wil je downloads en opbrengst zien, dan heeft de sleutel ook de rol Sales, Finance of Admin nodig, en vul je je vendor number in.</li></ul>
+<h2>Is mijn sleutel veilig?</h2>
+<p>De sleutel staat in de Keychain van je iPhone. AppNod vraagt er gegevens mee op bij Apple en verandert niets. Je kunt de sleutel altijd intrekken in App Store Connect.</p>
+<h2>Waarom komt een melding later?</h2>
+<p>AppNod heeft geen eigen server. iOS bepaalt wanneer de app op de achtergrond mag kijken. Een verandering kan daardoor uren later binnenkomen. Open de app om meteen te kijken.</p>
+<h2>Waarom missen er verkoopcijfers?</h2>
+<p>Apple geeft de cijfers per dag vrij, vaak pas later. AppNod toont van welke dag het nieuwste rapport is.</p>
+<h2>Hoe zeg ik mijn abonnement op?</h2>
+<p>Open Instellingen op je iPhone, tik op je naam en daarna op Abonnementen. Of tik in AppNod bij Instellingen op Beheer abonnement. Zeg minstens 24 uur voor de verlenging op.</p>
+<h2>Hoe herstel ik mijn aankoop?</h2>
+<p>Tik in AppNod bij Instellingen op Herstel aankopen. Gebruik hetzelfde Apple Account als bij de aankoop.</p>
+</section>
+<section id="en" lang="en">
+<h1>AppNod support</h1>
+<p>Do you have a question, or does something not work? Email <a href="mailto:movieswipecontact@gmail.com">movieswipecontact@gmail.com</a>. Never send your key or the .p8 file.</p>
+<h2>How do I connect my apps?</h2>
+<ul><li>In App Store Connect, open Users and Access, then Integrations. Make a key there and download the .p8 file.</li><li>Save the file in Files on your iPhone. Choose it in the settings of AppNod and fill in the Key ID and Issuer ID.</li><li>To see downloads and proceeds, the key also needs the Sales, Finance or Admin role, and you fill in your vendor number.</li></ul>
+<h2>Is my key safe?</h2>
+<p>The key is in the Keychain of your iPhone. AppNod uses it to ask Apple for data and changes nothing. You can always revoke the key in App Store Connect.</p>
+<h2>Why does a notification come late?</h2>
+<p>AppNod has no server of its own. iOS decides when the app may look in the background. A change can therefore arrive hours later. Open the app to look right away.</p>
+<h2>Why are sales figures missing?</h2>
+<p>Apple releases the figures per day, often later. AppNod shows which day the newest report is from.</p>
+<h2>How do I cancel my subscription?</h2>
+<p>Open Settings on your iPhone, tap your name and then Subscriptions. Or tap Manage subscription in the settings of AppNod. Cancel at least 24 hours before it renews.</p>
+<h2>How do I restore my purchase?</h2>
+<p>Tap Restore purchases in the settings of AppNod. Use the same Apple Account as for the purchase.</p>
+</section>
+</main>
+</body>
+</html>
